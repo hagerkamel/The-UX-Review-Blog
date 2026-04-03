@@ -1,0 +1,68 @@
+@media (max-width: 900px) {
+  .nav_links,
+  .nav_btn {
+    display: none;
+  }
+
+  .hero_flex {
+    flex-direction: column;
+  }
+
+  .hero_desc {
+    width: 100%;
+  }
+
+  .image_box {
+    margin-top: 30px;
+    transform: rotate(0);
+  }
+
+  .hero_section {
+    padding-block: 60px;
+  }
+
+  .LATEST_ARTICLES .container {
+    flex-direction: column;
+  }
+.articles_title p {left: 70%;}
+  .left_articles,
+  .right_articles {
+    width: 100%;
+  }
+
+  .right_articles {
+    position: static;
+    top: auto;
+  }
+
+  .left_articles .card {
+    flex-direction: column;
+    padding-inline: 10px;
+  }
+
+  .left_articles .card_text {
+    width: 100%;
+  }
+
+  .AUTHORS {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .AUTHORS .card {
+    width: 100%;
+  }
+
+  .join_content {
+    flex-direction: column;
+  }
+
+  .footer_content {
+    flex-direction: column;
+  }
+
+  .bottom_of_footer {
+    flex-direction: column;
+    gap: 20px;
+  }
+}
